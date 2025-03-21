@@ -8,7 +8,7 @@ import { Link } from 'react-router-dom';
 
 const AboutPage: React.FC = () => {
   return (
-    <div className="min-h-screen bg-tech-darkBlue text-white">
+    <div className="min-h-screen bg-tech-darkBlue text-tech-blue">
       <Navbar />
       <div className="pt-24">
         <About />
@@ -16,7 +16,7 @@ const AboutPage: React.FC = () => {
         <div className="flex justify-center gap-4 mb-16">
           <Button 
             asChild
-            className="bg-tech-blue hover:bg-tech-blue/80 text-white rounded-full px-8"
+            className="bg-tech-blue hover:bg-tech-blue/80 text-tech-darkBlue rounded-full px-8 font-bold"
           >
             <Link to="/experience">
               View Experience <ArrowRight className="ml-2 h-4 w-4" />
@@ -25,7 +25,7 @@ const AboutPage: React.FC = () => {
           <Button 
             asChild
             variant="outline" 
-            className="glass border-white/20 hover:bg-white/10 text-white rounded-full px-8"
+            className="glass border-tech-blue/40 hover:bg-tech-blue/10 text-tech-blue rounded-full px-8"
           >
             <Link to="/contact">
               Contact Me
@@ -33,7 +33,7 @@ const AboutPage: React.FC = () => {
           </Button>
         </div>
         
-        <footer className="py-6 text-center text-white/60 text-sm">
+        <footer className="py-6 text-center text-tech-blue/60 text-sm">
           <div className="container mx-auto">
             <p>© {new Date().getFullYear()} Subrat Phuyal. All rights reserved.</p>
           </div>

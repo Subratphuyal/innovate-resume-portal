@@ -1,4 +1,3 @@
-
 import type { Config } from "tailwindcss";
 
 export default {
@@ -63,15 +62,15 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				// Custom futuristic theme colors
+				// Custom theme colors (updated to black and gold)
 				tech: {
-					blue: '#0EA5E9',
-					darkBlue: '#172554',
-					purple: '#7E69AB',
-					cyan: '#06b6d4',
-					black: '#0f172a',
-					white: '#f8fafc',
-					gray: '#64748b'
+					blue: '#D4AF37', // Gold
+					darkBlue: '#000000', // Black
+					purple: '#D4AF37', // Gold
+					cyan: '#FFD700', // Brighter gold
+					black: '#000000', // Black
+					white: '#F5F5F5', // Off-white
+					gray: '#777777' // Darker gray
 				}
 			},
 			borderRadius: {

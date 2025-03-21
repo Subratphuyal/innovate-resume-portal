@@ -71,7 +71,7 @@ const Navbar: React.FC = () => {
             </Button>
 
             {isMenuOpen && (
-              <div className="fixed inset-0 glass flex flex-col justify-center items-center">
+              <div className="fixed inset-0 glass flex flex-col justify-center items-center bg-black/90">
                 <nav className="flex flex-col gap-8 text-center">
                   {menuItems.map((item) => (
                     <Link
@@ -80,7 +80,7 @@ const Navbar: React.FC = () => {
                       className={`text-lg font-medium transition-colors ${
                         location.pathname === item.href
                           ? 'text-tech-blue'
-                          : 'hover:text-tech-blue'
+                          : 'text-tech-white hover:text-tech-blue'
                       }`}
                     >
                       {item.name}
