@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -187,7 +188,8 @@ export default {
 			backgroundImage: {
 				'tech-grid': 'linear-gradient(rgba(6, 182, 212, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(6, 182, 212, 0.1) 1px, transparent 1px)',
 				'glass': 'linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05))',
-				'blue-gradient': 'linear-gradient(90deg, #0EA5E9, #7E69AB)'
+				'blue-gradient': 'linear-gradient(90deg, #0EA5E9, #7E69AB)',
+				'gold-gradient': 'linear-gradient(90deg, #D4AF37, #FFD700)'
 			},
 			backdropFilter: {
 				'none': 'none',
