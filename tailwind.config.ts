@@ -63,15 +63,16 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				// Custom theme colors (updated to black and gold)
+				// Custom theme colors (refined gold and black)
 				tech: {
-					blue: '#D4AF37', // Gold
+					blue: '#B8860B', // Darker gold
 					darkBlue: '#000000', // Black
-					purple: '#D4AF37', // Gold
-					cyan: '#FFD700', // Brighter gold
+					purple: '#996515', // Antique gold
+					cyan: '#DAA520', // Golden rod
 					black: '#000000', // Black
 					white: '#F5F5F5', // Off-white
-					gray: '#777777' // Darker gray
+					gray: '#777777', // Darker gray
+					gold: '#D4AF37' // True gold
 				}
 			},
 			borderRadius: {
@@ -145,11 +146,11 @@ export default {
 				'pulse-glow': {
 					'0%, 100%': {
 						opacity: '1',
-						boxShadow: '0 0 10px rgba(14, 165, 233, 0.7)'
+						boxShadow: '0 0 10px rgba(212, 175, 55, 0.7)'
 					},
 					'50%': {
 						opacity: '0.8',
-						boxShadow: '0 0 20px rgba(14, 165, 233, 0.9)'
+						boxShadow: '0 0 20px rgba(212, 175, 55, 0.9)'
 					}
 				},
 				'shimmer': {
@@ -179,17 +180,17 @@ export default {
 				'float': 'float 3s ease-in-out infinite',
 				'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
 				'shimmer': 'shimmer 2s linear infinite',
-				'rotate-slow': 'rotate-slow the-cool-guy linear infinite'
+				'rotate-slow': 'rotate-slow 60s linear infinite'
 			},
 			fontFamily: {
 				'space': ['"Space Grotesk"', 'sans-serif'],
 				'mono': ['"JetBrains Mono"', 'monospace']
 			},
 			backgroundImage: {
-				'tech-grid': 'linear-gradient(rgba(6, 182, 212, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(6, 182, 212, 0.1) 1px, transparent 1px)',
-				'glass': 'linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05))',
-				'blue-gradient': 'linear-gradient(90deg, #0EA5E9, #7E69AB)',
-				'gold-gradient': 'linear-gradient(90deg, #D4AF37, #FFD700)'
+				'tech-grid': 'linear-gradient(rgba(212, 175, 55, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(212, 175, 55, 0.05) 1px, transparent 1px)',
+				'glass': 'linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.03))',
+				'gold-gradient': 'linear-gradient(90deg, #B8860B, #DAA520)',
+				'black-gradient': 'linear-gradient(to bottom, #000000, #222222)'
 			},
 			backdropFilter: {
 				'none': 'none',
